@@ -3,7 +3,7 @@
     {
       "id": "basic",
       "plan": "الباقة الأساسية",
-      "priceEGP": "349",
+      "priceSAR": "349",
       "priceUSD": "95",
       "locationNote": "السعر بالدولار للمتدربين خارج السعودية",
       "highlight": false,
@@ -20,7 +20,7 @@
     {
       "id": "comprehensive",
       "plan": "الباقة الشاملة",
-      "priceEGP": "649",
+      "priceSAR": "649",
       "priceUSD": "175",
       "locationNote": "السعر بالدولار للمتدربين خارج السعودية",
       "highlight": true,
@@ -37,7 +37,7 @@
     {
       "id": "vip",
       "plan": "باقة VIP",
-      "priceEGP": "999",
+      "priceSAR": "999",
       "priceUSD": "270",
       "locationNote": "السعر بالدولار للمتدربين خارج السعودية",
       "highlight": false,

@@ -8,7 +8,7 @@
 
    المنطق:
    - نقرأ pricing.json، ولكل باقة بنستنسخ <template id="pricing-template">
-     ونعبّي فيه: اسم الباقة، السعر بالجنيه/الدولار، ملاحظة الموقع،
+     ونعبّي فيه: اسم الباقة، السعر بالريال/الدولار، ملاحظة الموقع،
      قائمة المزايا (كل مزية سطر بأيقونة صح)، زرار CTA بلينك الواتساب،
      وكمان بادج + كلاس تمييز لو الباقة highlight في البيانات.
    - عدد الباقات مش هيتغيّر كتير، فمفيش نقاط/كاروسيل هنا زي التحولات
@@ -61,7 +61,7 @@ function createPricingCard(item, template) {
   }
 
   card.querySelector('.pricing__plan').textContent = item.plan ?? '';
-  card.querySelector('.price-egp').textContent = item.priceEGP ?? '';
+  card.querySelector('.price-sar').textContent = item.priceSAR ?? '';
   card.querySelector('.pricing__price-usd-inline').textContent = item.priceUSD
     ? `$${item.priceUSD}`
     : '';
