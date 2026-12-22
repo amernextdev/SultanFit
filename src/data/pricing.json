@@ -5,41 +5,43 @@
       "plan": "الباقة الأساسية",
       "priceSAR": "349",
       "priceUSD": "95",
-      "locationNote": "السعر بالدولار للمتدربين خارج السعودية",
+      "locationNote": "شهريًا للمتدربين خارج السعودية",
       "highlight": false,
       "badge": "",
       "features": [
-        "خطة أكل شهرية مخصصة",
-        "خطة تمرين شهرية مخصصة",
-        "بدون متابعة أسبوعية مباشرة (تعتمد على نفسك)",
-        "دعم بالرسائل وقت الحاجة"
+        "خطة أكل وتمرين مخصصة لك",
+        "تقرير أسبوعي على الواتساب",
+        "تعديل الخطة مرة في الشهر",
+        "رد على استفساراتك خلال 48 ساعة"
       ],
       "ctaText": "ابدأ بالباقة الأساسية",
-      "whatsappLink": "/about-project.html"
+      "whatsappLink": "/about-project.html",
+      "period": "شهر"
     },
     {
       "id": "comprehensive",
       "plan": "الباقة الشاملة",
       "priceSAR": "649",
       "priceUSD": "175",
-      "locationNote": "السعر بالدولار للمتدربين خارج السعودية",
+      "locationNote": "شهريًا للمتدربين خارج السعودية",
       "highlight": true,
       "badge": "الأكثر طلبًا",
       "features": [
-        "خطة أكل وتمرين مخصصة بالكامل",
-        "متابعة أسبوعية على الواتساب",
-        "تعديل الخطة حسب تقدمك",
-        "دعم مباشر في أي استفسار"
+        "خطة أكل وتمرين مخصصة لك",
+        "تقرير أسبوعي على الواتساب",
+        "تعديل الخطة كل أسبوع حسب تقدمك",
+        "رد على استفساراتك خلال 24 ساعة"
       ],
       "ctaText": "ابدأ بالباقة الشاملة",
-      "whatsappLink": "/about-project.html"
+      "whatsappLink": "/about-project.html",
+      "period": "شهر"
     },
     {
       "id": "vip",
       "plan": "باقة VIP",
       "priceSAR": "999",
       "priceUSD": "270",
-      "locationNote": "السعر بالدولار للمتدربين خارج السعودية",
+      "locationNote": "شهريًا للمتدربين خارج السعودية",
       "highlight": false,
       "badge": "",
       "features": [
@@ -49,7 +51,8 @@
         "أولوية بالرد"
       ],
       "ctaText": "ابدأ بباقة VIP",
-      "whatsappLink": "/about-project.html"
+      "whatsappLink": "/about-project.html",
+      "period": "شهر"
     }
   ]
 }

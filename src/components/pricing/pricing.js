@@ -62,11 +62,18 @@ function createPricingCard(item, template) {
 
   card.querySelector('.pricing__plan').textContent = item.plan ?? '';
   card.querySelector('.price-sar').textContent = item.priceSAR ?? '';
-  card.querySelector('.pricing__price-usd-inline').textContent = item.priceUSD
-    ? `$${item.priceUSD}`
+  card.querySelector('.pricing__price-period').textContent = item.period
+    ? `/ ${item.period}`
     : '';
-  card.querySelector('.pricing__price-location-note').textContent =
-    item.locationNote ?? '';
+
+  // سعر الدولار في سطر الملاحظة، ومعزول LTR عشان علامة $ ما تتقلبش
+  if (item.priceUSD) {
+    const usd = document.createElement('bdi');
+    usd.dir = 'ltr';
+    usd.textContent = `$${item.priceUSD}`;
+    card.querySelector('.pricing__price-location-note')
+      .append(usd, ` ${item.locationNote ?? ''}`);
+  }
 
   const featuresList = card.querySelector('.pricing__features');
   (item.features ?? []).forEach((feature) => {

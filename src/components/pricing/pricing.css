@@ -91,9 +91,7 @@
   color: var(--color-text-secondary);
 }
 
-.pricing__price-slash { color: var(--color-text-muted); }
-
-.pricing__price-usd-inline {
+.pricing__price-period {
   font-family: var(--font-body);
   font-size: var(--fs-sm);
   color: var(--color-text-muted);
@@ -147,4 +145,12 @@
 .pricing__cta-btn:hover {
   background: var(--color-accent-hover);
   transform: translateY(-2px);
+}
+
+/* سطر مدة الاشتراك تحت الكروت */
+.pricing__note {
+  margin-top: var(--space-7);
+  text-align: center;
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
 }
