@@ -3,18 +3,18 @@
     {
       "id": 1,
       "clientLabel": "أحمد",
-      "duration": "4 شهور معانا",
-      "resultNote": "تخسيس ونحت واضح في الجسم كله",
+      "duration": "4 شهور معنا",
+      "resultNote": "نزول وزن ونحت واضح في الجسم كله",
       "beforeImage": "/images/transformations/one/before_1.{{extension}}",
       "afterImage": "/images/transformations/one/after_1.{{extension}}",
-      "beforeAlt": "أحمد قبل بدء برنامج تخسيس ونحت الجسم مع SultanFit",
+      "beforeAlt": "أحمد قبل بدء برنامج نزول الوزن ونحت الجسم مع SultanFit",
       "afterAlt": "أحمد بعد 4 شهور من المتابعة الأسبوعية مع SultanFit"
     },
     {
       "id": 2,
       "clientLabel": "عبدالله",
-      "duration": "3 شهور معانا",
-      "resultNote": "خسارة وزن ثابتة بدون رجيم قاسي",
+      "duration": "3 شهور معنا",
+      "resultNote": "نزول وزن ثابت بدون رجيم قاسي",
       "beforeImage": "/images/transformations/two/before_2.{{extension}}",
       "afterImage": "/images/transformations/two/after_2.{{extension}}",
       "beforeAlt": "عبدالله قبل بدء خطة الأكل والتمرين المخصصة مع SultanFit",
@@ -23,7 +23,7 @@
     {
       "id": 3,
       "clientLabel": "كريم",
-      "duration": "6 شهور معانا",
+      "duration": "6 شهور معنا",
       "resultNote": "بناء عضلات وزيادة قوة ملحوظة",
       "beforeImage": "/images/transformations/three/before_3.{{extension}}",
       "afterImage": "/images/transformations/three/after_3.{{extension}}",
