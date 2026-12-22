@@ -200,6 +200,7 @@
 .hero__stat-body { text-align: start; }
 
 .hero__stat-title {
+  line-height: var(--lh-tight);
   font-size: var(--fs-sm);
   font-family: var(--font-body);
   font-weight: var(--fw-semibold);

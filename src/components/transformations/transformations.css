@@ -143,11 +143,20 @@
 .transformations__dots {
   display: flex;
   justify-content: center;
-  gap: var(--space-2);
+  gap: 0;
   margin-top: var(--space-6);
 }
 
 .transformations__dot {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+}
+
+.transformations__dot::before {
+  content: "";
   width: 8px;
   height: 8px;
   border-radius: var(--radius-full);
@@ -155,9 +164,11 @@
   transition: background var(--transition-fast), width var(--transition-fast);
 }
 
-.transformations__dot--active {
-  background: var(--color-accent);
+.transformations__dot--active { width: 32px; }
+
+.transformations__dot--active::before {
   width: 22px;
+  background: var(--color-accent);
 }
 
 /* النقاط دليل تنقّل خاص بالكاروسيل الأفقي على الموبايل بس — من 1024px
