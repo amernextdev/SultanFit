@@ -3,32 +3,105 @@
     {
       "id": 1,
       "clientLabel": "أحمد",
-      "duration": "4 شهور معنا",
-      "resultNote": "نزول وزن ونحت واضح في الجسم كله",
-      "beforeImage": "/images/transformations/one/before_1.{{extension}}",
-      "afterImage": "/images/transformations/one/after_1.{{extension}}",
-      "beforeAlt": "أحمد قبل بدء برنامج نزول الوزن ونحت الجسم مع SultanFit",
-      "afterAlt": "أحمد بعد 4 شهور من المتابعة الأسبوعية مع SultanFit"
+      "duration": "4 شهور",
+      "goal": "تنشيف",
+      "metrics": [
+        {
+          "label": "الوزن",
+          "from": 96,
+          "to": 84,
+          "unit": "كجم"
+        },
+        {
+          "label": "الخصر",
+          "from": 104,
+          "to": 91,
+          "unit": "سم"
+        }
+      ],
+      "weights": [
+        96,
+        94.6,
+        93.8,
+        92.1,
+        91.5,
+        90,
+        89.4,
+        88.2,
+        87.9,
+        86.3,
+        85.5,
+        85.2,
+        84
+      ]
     },
     {
       "id": 2,
       "clientLabel": "عبدالله",
-      "duration": "3 شهور معنا",
-      "resultNote": "نزول وزن ثابت بدون رجيم قاسي",
-      "beforeImage": "/images/transformations/two/before_2.{{extension}}",
-      "afterImage": "/images/transformations/two/after_2.{{extension}}",
-      "beforeAlt": "عبدالله قبل بدء خطة الأكل والتمرين المخصصة مع SultanFit",
-      "afterAlt": "عبدالله بعد 3 شهور من الالتزام بخطته الشخصية مع SultanFit"
+      "duration": "3 شهور",
+      "goal": "نزول وزن",
+      "metrics": [
+        {
+          "label": "الوزن",
+          "from": 88,
+          "to": 81,
+          "unit": "كجم"
+        },
+        {
+          "label": "الخصر",
+          "from": 97,
+          "to": 90,
+          "unit": "سم"
+        }
+      ],
+      "weights": [
+        88,
+        87.1,
+        86.4,
+        86.5,
+        85.2,
+        84.6,
+        83.9,
+        83.8,
+        82.7,
+        82,
+        81.6,
+        81
+      ]
     },
     {
       "id": 3,
       "clientLabel": "كريم",
-      "duration": "6 شهور معنا",
-      "resultNote": "بناء عضلات وزيادة قوة ملحوظة",
-      "beforeImage": "/images/transformations/three/before_3.{{extension}}",
-      "afterImage": "/images/transformations/three/after_3.{{extension}}",
-      "beforeAlt": "كريم قبل بدء برنامج بناء العضلات مع SultanFit",
-      "afterAlt": "كريم بعد 6 شهور من خطة التمرين والتغذية مع SultanFit"
+      "duration": "6 شهور",
+      "goal": "بناء عضلات",
+      "metrics": [
+        {
+          "label": "الوزن",
+          "from": 68,
+          "to": 74,
+          "unit": "كجم"
+        },
+        {
+          "label": "محيط الذراع",
+          "from": 32,
+          "to": 36,
+          "unit": "سم"
+        }
+      ],
+      "weights": [
+        68,
+        68.4,
+        69.3,
+        69.5,
+        70.4,
+        70.8,
+        71.7,
+        71.9,
+        72.6,
+        73,
+        73.1,
+        74
+      ]
     }
   ]
 }

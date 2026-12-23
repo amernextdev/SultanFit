@@ -81,7 +81,10 @@ function openItem(btn) {
   if (!answer) return;
 
   btn.setAttribute("aria-expanded", "true");
+  const from = answer.hidden ? 0 : answer.offsetHeight;
+  answer.getAnimations?.().forEach((a) => a.cancel());
   answer.hidden = false;
+  animateAnswer(answer, from, true);
 }
 
 /**
@@ -93,7 +96,33 @@ function closeItem(btn) {
   if (!answer) return;
 
   btn.setAttribute("aria-expanded", "false");
-  answer.hidden = true;
+  const from = answer.offsetHeight;
+  answer.getAnimations?.().forEach((a) => a.cancel());
+
+  const animation = animateAnswer(answer, from, false);
+  if (!animation) answer.hidden = true;
+  else animation.onfinish = () => { answer.hidden = true; };
+}
+
+/**
+ * حركة فتح/غلق الإجابة (الارتفاع + المسافات + الشفافية)
+ * ترجع null لو الحركة غير مدعومة أو المستخدم مفعّل تقليل الحركة
+ */
+function animateAnswer(answer, from, opening) {
+  if (!answer.animate || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return null;
+
+  const collapsed = { height: "0px", paddingTop: "0px", paddingBottom: "0px", borderTopWidth: "0px", opacity: 0 };
+  const full = { height: `${answer.offsetHeight}px`, opacity: 1 };
+  const frames = opening
+    ? [from ? { height: `${from}px` } : collapsed, full]
+    : [{ height: `${from}px`, opacity: 1 }, collapsed];
+
+  // fill عند الغلق يمنع ومضة الإجابة قبل ما تتخفى
+  return answer.animate(frames, {
+    duration: 320,
+    easing: "cubic-bezier(0.16, 1, 0.3, 1)",
+    fill: opening ? "none" : "forwards",
+  });
 }
 
 /**

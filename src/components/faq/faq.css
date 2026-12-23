@@ -55,6 +55,7 @@
 }
 
 .faq__answer {
+  overflow: hidden;
   padding: 0 var(--space-5) var(--space-5);
   color: var(--color-text-secondary);
   border-top: 1px solid var(--color-border);
