@@ -119,3 +119,6 @@
     text-align: start;
   }
 }
+
+/* مساحة تحت حقوق النشر عشان الزر العائم ما يغطيها */
+.footer__inner { padding-bottom: calc(var(--space-11) + env(safe-area-inset-bottom)); }

@@ -22,6 +22,8 @@ initPricing();
 import "/src/components/faq/faq.js";
 import { initFloatingActions } from "/src/components/floating-actions/floating-actions.js";
 initFloatingActions();
+import { initReveal } from '/src/components/reveal/reveal.js';
+initReveal();
 import { MenuBot } from '/src/components/chatbot/chatbot.js';
 
    

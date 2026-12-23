@@ -178,3 +178,10 @@
     display: none;
   }
 }
+
+.transformations__note {
+  margin-top: var(--space-4);
+  text-align: center;
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+}

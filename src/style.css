@@ -253,3 +253,6 @@ a:focus-visible, button:focus-visible, .card:focus-visible {
     outline: 2px solid var(--color-accent); 
     outline-offset: 3px;
 }
+
+/* Reveal: الكلاس يضيفه reveal.js بس، فلو الـ JS ما اشتغل المحتوى يبقى ظاهر */
+.reveal-pending { opacity: 0; }
